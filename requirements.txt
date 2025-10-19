@@ -1,0 +1,7 @@
+pandas
+mysql-connector-python
+sqlalchemy
+matplotlib
+pymysql
+seaborn
+numpy
